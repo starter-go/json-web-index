@@ -1,3 +1,3 @@
-# security-web-app
+# json-web-index/server
 
-这个模块为 web 应用程序提供支持安全访问的能力
+这个模块为 web 应用程序提供 JWI 服务发现的 Web-API

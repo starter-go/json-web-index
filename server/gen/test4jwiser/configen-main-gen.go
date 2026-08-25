@@ -1,4 +1,4 @@
-package test4sat
+package test4jwiser
 
 import "github.com/starter-go/application"
 
@@ -30,7 +30,7 @@ func (inst *autoRegistrar) register(factory comFactory) error {
 func (inst*autoRegistrar) addAll() error {
 
     
-    inst.register(&p5df72d2631_testcom_Example4t{})
+    inst.register(&p3e90a56b8b_testcom_Example4t{})
 
 
     return nil

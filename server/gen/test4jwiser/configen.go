@@ -1,4 +1,4 @@
-package test4sat
+package test4jwiser
 
 import "github.com/starter-go/application"
 

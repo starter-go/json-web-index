@@ -3,14 +3,14 @@ package main
 import (
 	"os"
 
+	"github.com/starter-go/json-web-index/server/modules/jwiserver"
 	"github.com/starter-go/units"
-	simpleapptemplate "github.com/starter-go/v0/simple-app-template"
 )
 
 func main() {
 
 	a := os.Args
-	m := simpleapptemplate.ModuleForTest()
+	m := jwiserver.ModuleForTest()
 
 	c := &units.Context{
 		Arguments: a,

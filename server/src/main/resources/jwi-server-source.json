@@ -1,0 +1,18 @@
+{
+    "services": [
+        {
+            "label": "Hello, JWI (s1)",
+            "flags": [],
+            "protocols": [],
+            "properties": {
+                "a": "4",
+                "b": "c"
+            },
+            "ttl": 888
+        },
+        {
+            "label": "Hello, JWI (s2)",
+            "ttl": 1000
+        }
+    ]
+}

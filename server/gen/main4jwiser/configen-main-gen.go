@@ -1,4 +1,4 @@
-package main4sat
+package main4jwiser
 
 import "github.com/starter-go/application"
 
@@ -30,7 +30,7 @@ func (inst *autoRegistrar) register(factory comFactory) error {
 func (inst*autoRegistrar) addAll() error {
 
     
-    inst.register(&pde88e5193f_demo_ExampleController{})
+    inst.register(&pb84d6841e6_controllers_JwiIndexController{})
 
 
     return nil

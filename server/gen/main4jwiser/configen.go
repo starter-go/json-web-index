@@ -1,4 +1,4 @@
-package main4sat
+package main4jwiser
 
 import "github.com/starter-go/application"
 
