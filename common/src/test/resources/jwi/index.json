@@ -1,0 +1,32 @@
+{
+    "services": [
+        {
+            "host": "foo.bar.com.cn",
+            "port": 1234,
+            "url": "https://foo.bar.com.cn:1234/",
+            "flags": [
+                "foo",
+                "bar",
+                "hello"
+            ],
+            "protocols": [
+                "https",
+                "tls",
+                "tcp",
+                "ip"
+            ],
+            "properties": {
+                "x": "111",
+                "y": "222",
+                "z": "333"
+            },
+            "ttl": 3600000
+        },
+        {
+            "host": "bar.com.cn",
+            "port": 5678,
+            "url": "https://foo.bar.com.cn:5678/",
+            "ttl": 3600
+        }
+    ]
+}
