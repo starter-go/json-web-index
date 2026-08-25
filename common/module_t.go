@@ -10,8 +10,8 @@ import (
 
 const (
 	theModuleName     = "github.com/starter-go/json-web-index/common"
-	theModuleVersion  = "v0.10.0"
-	theModuleRevision = 0
+	theModuleVersion  = "v0.10.1"
+	theModuleRevision = 1
 )
 
 ////////////////////////////////////////////////////////////////////////////////
